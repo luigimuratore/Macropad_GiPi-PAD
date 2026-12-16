@@ -1,0 +1,446 @@
+{
+  "name": "Macropad Gigi",
+  "vendorId": "0x1209",
+  "productId": "0x0001",
+  "matrix": {
+    "rows": 5,
+    "cols": 4
+  },
+  "layouts": {
+    "keymap": [
+      [
+        "4,0\n\n\n\n\n\n\n\n\ne0",
+        {
+          "x": 0.25
+        },
+        "4,1\n\n\n\n\n\n\n\n\ne1",
+        {
+          "x": 0.5,
+          "w": 1.5
+        },
+        "4,3",
+        {
+          "x": 0.25,
+          "w": 0.35,
+          "h": 0.35,
+          "y": 0.325
+        },
+        "4,3"
+      ],
+      [
+        {
+          "y": 0.5
+        },
+        "0,0",
+        "0,1",
+        "0,2",
+        "0,3",
+        {
+          "x": 0.75,
+          "w": 0.5,
+          "h": 3.5
+        },
+        "4,2"
+      ],
+      [
+        "1,0",
+        "1,1",
+        "1,2",
+        "1,3"
+      ],
+      [
+        "2,0",
+        "2,1",
+        "2,2",
+        "2,3"
+      ],
+      [
+        "3,0",
+        "3,1",
+        "3,2",
+        "3,3"
+      ]
+    ]
+  },
+  "menus": [
+    {
+      "label": "RGB LED",
+      "content": [
+        {
+          "label": "Colori dei layer",
+          "content": [
+            {
+              "label": "Layer 0",
+              "type": "dropdown",
+              "options": [
+                "Ciano",
+                "Arancione",
+                "Viola",
+                "Verde",
+                "Blu",
+                "Azzurro",
+                "Menta",
+                "Turchese",
+                "Indaco",
+                "Magenta",
+                "Rosa",
+                "Ambra",
+                "Giallo",
+                "Lime",
+                "Bianco",
+                "Spento"
+              ],
+              "content": [
+                "id_macropad_1",
+                0,
+                1
+              ]
+            },
+            {
+              "label": "Layer 1",
+              "type": "dropdown",
+              "options": [
+                "Ciano",
+                "Arancione",
+                "Viola",
+                "Verde",
+                "Blu",
+                "Azzurro",
+                "Menta",
+                "Turchese",
+                "Indaco",
+                "Magenta",
+                "Rosa",
+                "Ambra",
+                "Giallo",
+                "Lime",
+                "Bianco",
+                "Spento"
+              ],
+              "content": [
+                "id_macropad_2",
+                0,
+                2
+              ]
+            },
+            {
+              "label": "Layer 2",
+              "type": "dropdown",
+              "options": [
+                "Ciano",
+                "Arancione",
+                "Viola",
+                "Verde",
+                "Blu",
+                "Azzurro",
+                "Menta",
+                "Turchese",
+                "Indaco",
+                "Magenta",
+                "Rosa",
+                "Ambra",
+                "Giallo",
+                "Lime",
+                "Bianco",
+                "Spento"
+              ],
+              "content": [
+                "id_macropad_3",
+                0,
+                3
+              ]
+            },
+            {
+              "label": "Layer 3",
+              "type": "dropdown",
+              "options": [
+                "Ciano",
+                "Arancione",
+                "Viola",
+                "Verde",
+                "Blu",
+                "Azzurro",
+                "Menta",
+                "Turchese",
+                "Indaco",
+                "Magenta",
+                "Rosa",
+                "Ambra",
+                "Giallo",
+                "Lime",
+                "Bianco",
+                "Spento"
+              ],
+              "content": [
+                "id_macropad_4",
+                0,
+                4
+              ]
+            },
+            {
+              "label": "Luminosita LED",
+              "type": "range",
+              "options": [
+                0,
+                15
+              ],
+              "content": [
+                "id_macropad_5",
+                0,
+                5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Display OLED",
+      "content": [
+        {
+          "label": "Schermo",
+          "content": [
+            {
+              "label": "Animazione",
+              "type": "dropdown",
+              "options": [
+                "Punto avanti e indietro",
+                "Barra",
+                "Scorrimento",
+                "Nessuna"
+              ],
+              "content": [
+                "id_macropad_6",
+                0,
+                6
+              ]
+            },
+            {
+              "label": "Velocita",
+              "type": "dropdown",
+              "options": [
+                "Lenta",
+                "Normale",
+                "Veloce",
+                "Molto veloce"
+              ],
+              "content": [
+                "id_macropad_7",
+                0,
+                7
+              ]
+            },
+            {
+              "label": "Luminosita",
+              "type": "dropdown",
+              "options": [
+                "Bassa",
+                "Media",
+                "Alta",
+                "Massima"
+              ],
+              "content": [
+                "id_macropad_8",
+                0,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Icone per layer",
+          "content": [
+            {
+              "label": "Icona layer 0",
+              "type": "dropdown",
+              "options": [
+                "Nessuna",
+                "Browser",
+                "Musica",
+                "Codice",
+                "Video",
+                "Gioco",
+                "Disegno",
+                "Chat",
+                "DaVinci Resolve",
+                "Fusion 360"
+              ],
+              "content": [
+                "id_macropad_11",
+                0,
+                11
+              ]
+            },
+            {
+              "label": "Icona layer 1",
+              "type": "dropdown",
+              "options": [
+                "Nessuna",
+                "Browser",
+                "Musica",
+                "Codice",
+                "Video",
+                "Gioco",
+                "Disegno",
+                "Chat",
+                "DaVinci Resolve",
+                "Fusion 360"
+              ],
+              "content": [
+                "id_macropad_12",
+                0,
+                12
+              ]
+            },
+            {
+              "label": "Icona layer 2",
+              "type": "dropdown",
+              "options": [
+                "Nessuna",
+                "Browser",
+                "Musica",
+                "Codice",
+                "Video",
+                "Gioco",
+                "Disegno",
+                "Chat",
+                "DaVinci Resolve",
+                "Fusion 360"
+              ],
+              "content": [
+                "id_macropad_13",
+                0,
+                13
+              ]
+            },
+            {
+              "label": "Icona layer 3",
+              "type": "dropdown",
+              "options": [
+                "Nessuna",
+                "Browser",
+                "Musica",
+                "Codice",
+                "Video",
+                "Gioco",
+                "Disegno",
+                "Chat",
+                "DaVinci Resolve",
+                "Fusion 360"
+              ],
+              "content": [
+                "id_macropad_14",
+                0,
+                14
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Slider",
+      "content": [
+        {
+          "label": "Funzione per layer",
+          "content": [
+            {
+              "label": "Layer 0",
+              "type": "dropdown",
+              "options": [
+                "Volume",
+                "Pagina su / giu",
+                "Frame avanti / indietro",
+                "Zoom Cmd + / - (Mac)",
+                "Disattivato"
+              ],
+              "content": [
+                "id_macropad_16",
+                0,
+                16
+              ]
+            },
+            {
+              "label": "Layer 1",
+              "type": "dropdown",
+              "options": [
+                "Volume",
+                "Pagina su / giu",
+                "Frame avanti / indietro",
+                "Zoom Cmd + / - (Mac)",
+                "Disattivato"
+              ],
+              "content": [
+                "id_macropad_17",
+                0,
+                17
+              ]
+            },
+            {
+              "label": "Layer 2",
+              "type": "dropdown",
+              "options": [
+                "Volume",
+                "Pagina su / giu",
+                "Frame avanti / indietro",
+                "Zoom Cmd + / - (Mac)",
+                "Disattivato"
+              ],
+              "content": [
+                "id_macropad_18",
+                0,
+                18
+              ]
+            },
+            {
+              "label": "Layer 3",
+              "type": "dropdown",
+              "options": [
+                "Volume",
+                "Pagina su / giu",
+                "Frame avanti / indietro",
+                "Zoom Cmd + / - (Mac)",
+                "Disattivato"
+              ],
+              "content": [
+                "id_macropad_19",
+                0,
+                19
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Impostazioni generali",
+          "content": [
+            {
+              "label": "Inverti direzione",
+              "type": "toggle",
+              "content": [
+                "id_macropad_9",
+                0,
+                9
+              ]
+            },
+            {
+              "label": "Disattiva slider",
+              "type": "toggle",
+              "content": [
+                "id_macropad_10",
+                0,
+                10
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "customKeycodes": [
+    {
+      "name": "Cambia layer",
+      "title": "Passa al layer successivo: 0, 1, 2, 3",
+      "shortName": "Layer+"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1210" viewBox="0 0 1600 1210" role="img" aria-label="Vista dal basso del macropad, matrice sedici switch e schema dei collegamenti dei moduli">
+<rect width="1600" height="1210" fill="#f6f7f9"/>
+<style>text{font-family:Arial,sans-serif;fill:#192330} .title{font-size:30px;font-weight:bold}.sub{font-size:18px}.label{font-size:19px;font-weight:bold}.small{font-size:16px}.tiny{font-size:14px}.frame{fill:#fff;stroke:#728094;stroke-width:2}.comp{fill:#e9eef5;stroke:#43566d;stroke-width:2}.col{stroke:#1970bd;stroke-width:3;fill:none}.row{stroke:#c34935;stroke-width:3;fill:none}.wire{stroke:#303d4d;stroke-width:2.5;fill:none}.dotr{fill:#c34935}.dotb{fill:#1970bd}</style>
+<text x="50" y="50" class="title">MACROPAD — vista dal basso</text>
+<text x="50" y="80" class="sub">Retro in alto · slider a sinistra perché si guarda il pannello da sotto</text>
+<rect x="35" y="105" width="985" height="930" rx="25" class="frame"/>
+<text x="528" y="136" text-anchor="middle" class="label">BORDO POSTERIORE / USB</text>
+<rect x="62" y="175" width="66" height="500" rx="8" class="comp"/>
+<text x="95" y="232" text-anchor="middle" class="small" transform="rotate(-90 95 232)">HW-233</text>
+<rect x="68" y="385" width="54" height="35" rx="5" fill="#a9b9cb"/><text x="95" y="712" text-anchor="middle" class="small">SLIDER</text>
+<circle cx="205" cy="180" r="32" class="comp"/><text x="205" y="186" text-anchor="middle" class="small">LED</text>
+<circle cx="375" cy="180" r="37" class="comp"/><text x="375" y="185" text-anchor="middle" class="small">ENC 2</text>
+<circle cx="545" cy="180" r="37" class="comp"/><text x="545" y="185" text-anchor="middle" class="small">ENC 1</text>
+<rect x="690" y="150" width="220" height="65" rx="6" class="comp"/><text x="800" y="188" text-anchor="middle" class="small">OLED · retro</text>
+<text x="965" y="760" text-anchor="end" class="small">DAVANTI</text>
+<text x="1050" y="140" class="label">Collegamenti ai pin</text>
+<text x="1050" y="170" class="small">Rispettare le scritte sui moduli.</text>
+<text x="893" y="241" text-anchor="middle" class="small">D7</text><path class="col" d="M 893 250 V 696"/>
+<text x="708" y="241" text-anchor="middle" class="small">D8</text><path class="col" d="M 708 250 V 696"/>
+<text x="523" y="241" text-anchor="middle" class="small">D10</text><path class="col" d="M 523 250 V 696"/>
+<text x="338" y="241" text-anchor="middle" class="small">D16 / MOSI</text><path class="col" d="M 338 250 V 696"/>
+<path class="row" d="M 180 347 H 960"/><text x="965" y="353" class="small">D4</text>
+<rect x="808" y="273" width="54" height="44" rx="4" class="comp"/>
+<text x="835" y="300" text-anchor="middle" class="small">S01</text>
+<circle cx="804" cy="300" r="4" fill="#303d4d"/><circle cx="866" cy="300" r="4" fill="#303d4d"/>
+<path class="col" d="M866 300 H893"/><circle class="dotb" cx="893" cy="300" r="4"/>
+<path class="wire" d="M804 300 H793 V308"/>
+<rect x="788" y="308" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M788 324 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M793 330 V347"/><circle class="dotr" cx="793" cy="347" r="4"/>
+<rect x="623" y="273" width="54" height="44" rx="4" class="comp"/>
+<text x="650" y="300" text-anchor="middle" class="small">S02</text>
+<circle cx="619" cy="300" r="4" fill="#303d4d"/><circle cx="681" cy="300" r="4" fill="#303d4d"/>
+<path class="col" d="M681 300 H708"/><circle class="dotb" cx="708" cy="300" r="4"/>
+<path class="wire" d="M619 300 H608 V308"/>
+<rect x="603" y="308" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M603 324 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M608 330 V347"/><circle class="dotr" cx="608" cy="347" r="4"/>
+<rect x="438" y="273" width="54" height="44" rx="4" class="comp"/>
+<text x="465" y="300" text-anchor="middle" class="small">S03</text>
+<circle cx="434" cy="300" r="4" fill="#303d4d"/><circle cx="496" cy="300" r="4" fill="#303d4d"/>
+<path class="col" d="M496 300 H523"/><circle class="dotb" cx="523" cy="300" r="4"/>
+<path class="wire" d="M434 300 H423 V308"/>
+<rect x="418" y="308" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M418 324 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M423 330 V347"/><circle class="dotr" cx="423" cy="347" r="4"/>
+<rect x="253" y="273" width="54" height="44" rx="4" class="comp"/>
+<text x="280" y="300" text-anchor="middle" class="small">S04</text>
+<circle cx="249" cy="300" r="4" fill="#303d4d"/><circle cx="311" cy="300" r="4" fill="#303d4d"/>
+<path class="col" d="M311 300 H338"/><circle class="dotb" cx="338" cy="300" r="4"/>
+<path class="wire" d="M249 300 H238 V308"/>
+<rect x="233" y="308" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M233 324 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M238 330 V347"/><circle class="dotr" cx="238" cy="347" r="4"/>
+<path class="row" d="M 180 457 H 960"/><text x="965" y="463" class="small">D5</text>
+<rect x="808" y="383" width="54" height="44" rx="4" class="comp"/>
+<text x="835" y="410" text-anchor="middle" class="small">S05</text>
+<circle cx="804" cy="410" r="4" fill="#303d4d"/><circle cx="866" cy="410" r="4" fill="#303d4d"/>
+<path class="col" d="M866 410 H893"/><circle class="dotb" cx="893" cy="410" r="4"/>
+<path class="wire" d="M804 410 H793 V418"/>
+<rect x="788" y="418" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M788 434 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M793 440 V457"/><circle class="dotr" cx="793" cy="457" r="4"/>
+<rect x="623" y="383" width="54" height="44" rx="4" class="comp"/>
+<text x="650" y="410" text-anchor="middle" class="small">S06</text>
+<circle cx="619" cy="410" r="4" fill="#303d4d"/><circle cx="681" cy="410" r="4" fill="#303d4d"/>
+<path class="col" d="M681 410 H708"/><circle class="dotb" cx="708" cy="410" r="4"/>
+<path class="wire" d="M619 410 H608 V418"/>
+<rect x="603" y="418" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M603 434 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M608 440 V457"/><circle class="dotr" cx="608" cy="457" r="4"/>
+<rect x="438" y="383" width="54" height="44" rx="4" class="comp"/>
+<text x="465" y="410" text-anchor="middle" class="small">S07</text>
+<circle cx="434" cy="410" r="4" fill="#303d4d"/><circle cx="496" cy="410" r="4" fill="#303d4d"/>
+<path class="col" d="M496 410 H523"/><circle class="dotb" cx="523" cy="410" r="4"/>
+<path class="wire" d="M434 410 H423 V418"/>
+<rect x="418" y="418" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M418 434 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M423 440 V457"/><circle class="dotr" cx="423" cy="457" r="4"/>
+<rect x="253" y="383" width="54" height="44" rx="4" class="comp"/>
+<text x="280" y="410" text-anchor="middle" class="small">S08</text>
+<circle cx="249" cy="410" r="4" fill="#303d4d"/><circle cx="311" cy="410" r="4" fill="#303d4d"/>
+<path class="col" d="M311 410 H338"/><circle class="dotb" cx="338" cy="410" r="4"/>
+<path class="wire" d="M249 410 H238 V418"/>
+<rect x="233" y="418" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M233 434 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M238 440 V457"/><circle class="dotr" cx="238" cy="457" r="4"/>
+<path class="row" d="M 180 567 H 960"/><text x="965" y="573" class="small">D6</text>
+<rect x="808" y="493" width="54" height="44" rx="4" class="comp"/>
+<text x="835" y="520" text-anchor="middle" class="small">S09</text>
+<circle cx="804" cy="520" r="4" fill="#303d4d"/><circle cx="866" cy="520" r="4" fill="#303d4d"/>
+<path class="col" d="M866 520 H893"/><circle class="dotb" cx="893" cy="520" r="4"/>
+<path class="wire" d="M804 520 H793 V528"/>
+<rect x="788" y="528" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M788 544 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M793 550 V567"/><circle class="dotr" cx="793" cy="567" r="4"/>
+<rect x="623" y="493" width="54" height="44" rx="4" class="comp"/>
+<text x="650" y="520" text-anchor="middle" class="small">S10</text>
+<circle cx="619" cy="520" r="4" fill="#303d4d"/><circle cx="681" cy="520" r="4" fill="#303d4d"/>
+<path class="col" d="M681 520 H708"/><circle class="dotb" cx="708" cy="520" r="4"/>
+<path class="wire" d="M619 520 H608 V528"/>
+<rect x="603" y="528" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M603 544 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M608 550 V567"/><circle class="dotr" cx="608" cy="567" r="4"/>
+<rect x="438" y="493" width="54" height="44" rx="4" class="comp"/>
+<text x="465" y="520" text-anchor="middle" class="small">S11</text>
+<circle cx="434" cy="520" r="4" fill="#303d4d"/><circle cx="496" cy="520" r="4" fill="#303d4d"/>
+<path class="col" d="M496 520 H523"/><circle class="dotb" cx="523" cy="520" r="4"/>
+<path class="wire" d="M434 520 H423 V528"/>
+<rect x="418" y="528" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M418 544 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M423 550 V567"/><circle class="dotr" cx="423" cy="567" r="4"/>
+<rect x="253" y="493" width="54" height="44" rx="4" class="comp"/>
+<text x="280" y="520" text-anchor="middle" class="small">S12</text>
+<circle cx="249" cy="520" r="4" fill="#303d4d"/><circle cx="311" cy="520" r="4" fill="#303d4d"/>
+<path class="col" d="M311 520 H338"/><circle class="dotb" cx="338" cy="520" r="4"/>
+<path class="wire" d="M249 520 H238 V528"/>
+<rect x="233" y="528" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M233 544 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M238 550 V567"/><circle class="dotr" cx="238" cy="567" r="4"/>
+<path class="row" d="M 180 677 H 960"/><text x="965" y="683" class="small">D9</text>
+<rect x="808" y="603" width="54" height="44" rx="4" class="comp"/>
+<text x="835" y="630" text-anchor="middle" class="small">S13</text>
+<circle cx="804" cy="630" r="4" fill="#303d4d"/><circle cx="866" cy="630" r="4" fill="#303d4d"/>
+<path class="col" d="M866 630 H893"/><circle class="dotb" cx="893" cy="630" r="4"/>
+<path class="wire" d="M804 630 H793 V638"/>
+<rect x="788" y="638" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M788 654 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M793 660 V677"/><circle class="dotr" cx="793" cy="677" r="4"/>
+<rect x="623" y="603" width="54" height="44" rx="4" class="comp"/>
+<text x="650" y="630" text-anchor="middle" class="small">S14</text>
+<circle cx="619" cy="630" r="4" fill="#303d4d"/><circle cx="681" cy="630" r="4" fill="#303d4d"/>
+<path class="col" d="M681 630 H708"/><circle class="dotb" cx="708" cy="630" r="4"/>
+<path class="wire" d="M619 630 H608 V638"/>
+<rect x="603" y="638" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M603 654 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M608 660 V677"/><circle class="dotr" cx="608" cy="677" r="4"/>
+<rect x="438" y="603" width="54" height="44" rx="4" class="comp"/>
+<text x="465" y="630" text-anchor="middle" class="small">S15</text>
+<circle cx="434" cy="630" r="4" fill="#303d4d"/><circle cx="496" cy="630" r="4" fill="#303d4d"/>
+<path class="col" d="M496 630 H523"/><circle class="dotb" cx="523" cy="630" r="4"/>
+<path class="wire" d="M434 630 H423 V638"/>
+<rect x="418" y="638" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M418 654 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M423 660 V677"/><circle class="dotr" cx="423" cy="677" r="4"/>
+<rect x="253" y="603" width="54" height="44" rx="4" class="comp"/>
+<text x="280" y="630" text-anchor="middle" class="small">S16</text>
+<circle cx="249" cy="630" r="4" fill="#303d4d"/><circle cx="311" cy="630" r="4" fill="#303d4d"/>
+<path class="col" d="M311 630 H338"/><circle class="dotb" cx="338" cy="630" r="4"/>
+<path class="wire" d="M249 630 H238 V638"/>
+<rect x="233" y="638" width="10" height="22" rx="3" fill="#e7ac55" stroke="#463222"/>
+<path d="M233 654 h10" stroke="#1c1c1c" stroke-width="3"/>
+<path class="row" d="M238 660 V677"/><circle class="dotr" cx="238" cy="677" r="4"/>
+<text x="110" y="790" class="label">Lettura della matrice</text>
+<text x="110" y="822" class="small">Blu = colonna · rosso = riga · pallino = collegamento.</text>
+<text x="110" y="851" class="small">Gli incroci senza pallino NON sono collegati.</text>
+<text x="110" y="880" class="small">Fascetta nera dei 16 diodi verso la riga rossa.</text>
+<text x="110" y="909" class="small">Terminali switch disegnati simbolicamente: verificare i tuoi.</text>
+<text x="110" y="938" class="small">S01 (profilo) è a destra guardando da sotto.</text>
+<rect x="1045" y="205" width="510" height="132" rx="9" class="frame"/><text x="1063" y="233" class="label">ENC 1</text>
+<text x="1063" y="258" class="small">CLK → RXI / D0</text>
+<text x="1063" y="281" class="small">DT → TXO / D1</text>
+<text x="1063" y="304" class="small">SW → A1</text>
+<text x="1063" y="327" class="small">+ → VCC · GND → GND</text>
+<rect x="1045" y="350" width="510" height="132" rx="9" class="frame"/><text x="1063" y="378" class="label">ENC 2</text>
+<text x="1063" y="403" class="small">CLK → 14 / MISO</text>
+<text x="1063" y="426" class="small">DT → 15 / SCK</text>
+<text x="1063" y="449" class="small">SW → A2</text>
+<text x="1063" y="472" class="small">+ → VCC · GND → GND</text>
+<rect x="1045" y="495" width="510" height="132" rx="9" class="frame"/><text x="1063" y="523" class="label">OLED</text>
+<text x="1063" y="548" class="small">SDA → 2 / SDA</text>
+<text x="1063" y="571" class="small">SCL → 3 / SCL</text>
+<text x="1063" y="594" class="small">VCC → VCC</text>
+<text x="1063" y="617" class="small">GND → GND</text>
+<rect x="1045" y="640" width="510" height="132" rx="9" class="frame"/><text x="1063" y="668" class="label">SLIDER</text>
+<text x="1063" y="693" class="small">OTA → A0</text>
+<text x="1063" y="716" class="small">VCC → VCC</text>
+<text x="1063" y="739" class="small">GND → GND</text>
+<text x="1063" y="762" class="small">OTB e secondo VCC/GND: liberi</text>
+<rect x="1045" y="785" width="510" height="132" rx="9" class="frame"/><text x="1063" y="813" class="label">LED</text>
+<text x="1063" y="838" class="small">A3 → 1 kΩ → anodo (+)</text>
+<text x="1063" y="861" class="small">catodo (−) → GND</text>
+<text x="50" y="1090" class="sub">Prima di alimentare: verificare tensione VCC, pinout della scheda e compatibilità OLED / I²C.</text>
+<text x="50" y="1122" class="sub">Schema di cablaggio: i moduli non sono raffigurati in scala e i loro pin fisici possono essere disposti diversamente.</text>
+<text x="50" y="1154" class="sub">Saldare sempre con USB scollegata.</text></svg>

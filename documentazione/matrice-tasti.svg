@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 540" width="910" height="540" role="img" aria-label="Matrice di sedici pulsanti con diodi verso le righe">
+<rect width="910" height="540" fill="white"/>
+<style>text{font:16px sans-serif;fill:#171717}.small{font-size:13px}.rail{stroke:#1359a4;stroke-width:2;fill:none}.row{stroke:#a23428;stroke-width:2;fill:none}.elem{stroke:#242424;stroke-width:2;fill:none}.dot{fill:#a23428}</style>
+<text x="455" y="26" text-anchor="middle" font-weight="bold">Matrice 4 × 4 — schema elettrico, non vista dal basso</text>
+<text x="95" y="60" text-anchor="middle">D7</text><path class="rail" d="M95 68 V477"/>
+<text x="280" y="60" text-anchor="middle">D8</text><path class="rail" d="M280 68 V477"/>
+<text x="465" y="60" text-anchor="middle">D10</text><path class="rail" d="M465 68 V477"/>
+<text x="650" y="60" text-anchor="middle">D16 / MOSI</text><path class="rail" d="M650 68 V477"/>
+<text x="14" y="160">D4</text><path class="row" d="M45 155 H810"/>
+<path class="rail" d="M95 123 h18"/><circle cx="95" cy="123" r="3" fill="#1359a4"/>
+<path class="elem" d="M113 123 h8 M121 123 l17 -12 M142 123 h7"/><circle cx="121" cy="123" r="2" fill="#222"/><circle cx="142" cy="123" r="2" fill="#222"/>
+<path class="elem" d="M149 123 h5 M154 115 v16 l16 -8 z M173 114 v18 M173 123 h28"/>
+<path class="row" d="M201 123 V155"/><circle class="dot" cx="201" cy="155" r="3.2"/><text class="small" x="109" y="106">S01</text>
+<path class="rail" d="M280 123 h18"/><circle cx="280" cy="123" r="3" fill="#1359a4"/>
+<path class="elem" d="M298 123 h8 M306 123 l17 -12 M327 123 h7"/><circle cx="306" cy="123" r="2" fill="#222"/><circle cx="327" cy="123" r="2" fill="#222"/>
+<path class="elem" d="M334 123 h5 M339 115 v16 l16 -8 z M358 114 v18 M358 123 h28"/>
+<path class="row" d="M386 123 V155"/><circle class="dot" cx="386" cy="155" r="3.2"/><text class="small" x="294" y="106">S02</text>
+<path class="rail" d="M465 123 h18"/><circle cx="465" cy="123" r="3" fill="#1359a4"/>
+<path class="elem" d="M483 123 h8 M491 123 l17 -12 M512 123 h7"/><circle cx="491" cy="123" r="2" fill="#222"/><circle cx="512" cy="123" r="2" fill="#222"/>
+<path class="elem" d="M519 123 h5 M524 115 v16 l16 -8 z M543 114 v18 M543 123 h28"/>
+<path class="row" d="M571 123 V155"/><circle class="dot" cx="571" cy="155" r="3.2"/><text class="small" x="479" y="106">S03</text>
+<path class="rail" d="M650 123 h18"/><circle cx="650" cy="123" r="3" fill="#1359a4"/>
+<path class="elem" d="M668 123 h8 M676 123 l17 -12 M697 123 h7"/><circle cx="676" cy="123" r="2" fill="#222"/><circle cx="697" cy="123" r="2" fill="#222"/>
+<path class="elem" d="M704 123 h5 M709 115 v16 l16 -8 z M728 114 v18 M728 123 h28"/>
+<path class="row" d="M756 123 V155"/><circle class="dot" cx="756" cy="155" r="3.2"/><text class="small" x="664" y="106">S04</text>
+<text x="14" y="250">D5</text><path class="row" d="M45 245 H810"/>
+<path class="rail" d="M95 213 h18"/><circle cx="95" cy="213" r="3" fill="#1359a4"/>
+<path class="elem" d="M113 213 h8 M121 213 l17 -12 M142 213 h7"/><circle cx="121" cy="213" r="2" fill="#222"/><circle cx="142" cy="213" r="2" fill="#222"/>
+<path class="elem" d="M149 213 h5 M154 205 v16 l16 -8 z M173 204 v18 M173 213 h28"/>
+<path class="row" d="M201 213 V245"/><circle class="dot" cx="201" cy="245" r="3.2"/><text class="small" x="109" y="196">S05</text>
+<path class="rail" d="M280 213 h18"/><circle cx="280" cy="213" r="3" fill="#1359a4"/>
+<path class="elem" d="M298 213 h8 M306 213 l17 -12 M327 213 h7"/><circle cx="306" cy="213" r="2" fill="#222"/><circle cx="327" cy="213" r="2" fill="#222"/>
+<path class="elem" d="M334 213 h5 M339 205 v16 l16 -8 z M358 204 v18 M358 213 h28"/>
+<path class="row" d="M386 213 V245"/><circle class="dot" cx="386" cy="245" r="3.2"/><text class="small" x="294" y="196">S06</text>
+<path class="rail" d="M465 213 h18"/><circle cx="465" cy="213" r="3" fill="#1359a4"/>
+<path class="elem" d="M483 213 h8 M491 213 l17 -12 M512 213 h7"/><circle cx="491" cy="213" r="2" fill="#222"/><circle cx="512" cy="213" r="2" fill="#222"/>
+<path class="elem" d="M519 213 h5 M524 205 v16 l16 -8 z M543 204 v18 M543 213 h28"/>
+<path class="row" d="M571 213 V245"/><circle class="dot" cx="571" cy="245" r="3.2"/><text class="small" x="479" y="196">S07</text>
+<path class="rail" d="M650 213 h18"/><circle cx="650" cy="213" r="3" fill="#1359a4"/>
+<path class="elem" d="M668 213 h8 M676 213 l17 -12 M697 213 h7"/><circle cx="676" cy="213" r="2" fill="#222"/><circle cx="697" cy="213" r="2" fill="#222"/>
+<path class="elem" d="M704 213 h5 M709 205 v16 l16 -8 z M728 204 v18 M728 213 h28"/>
+<path class="row" d="M756 213 V245"/><circle class="dot" cx="756" cy="245" r="3.2"/><text class="small" x="664" y="196">S08</text>
+<text x="14" y="340">D6</text><path class="row" d="M45 335 H810"/>
+<path class="rail" d="M95 303 h18"/><circle cx="95" cy="303" r="3" fill="#1359a4"/>
+<path class="elem" d="M113 303 h8 M121 303 l17 -12 M142 303 h7"/><circle cx="121" cy="303" r="2" fill="#222"/><circle cx="142" cy="303" r="2" fill="#222"/>
+<path class="elem" d="M149 303 h5 M154 295 v16 l16 -8 z M173 294 v18 M173 303 h28"/>
+<path class="row" d="M201 303 V335"/><circle class="dot" cx="201" cy="335" r="3.2"/><text class="small" x="109" y="286">S09</text>
+<path class="rail" d="M280 303 h18"/><circle cx="280" cy="303" r="3" fill="#1359a4"/>
+<path class="elem" d="M298 303 h8 M306 303 l17 -12 M327 303 h7"/><circle cx="306" cy="303" r="2" fill="#222"/><circle cx="327" cy="303" r="2" fill="#222"/>
+<path class="elem" d="M334 303 h5 M339 295 v16 l16 -8 z M358 294 v18 M358 303 h28"/>
+<path class="row" d="M386 303 V335"/><circle class="dot" cx="386" cy="335" r="3.2"/><text class="small" x="294" y="286">S10</text>
+<path class="rail" d="M465 303 h18"/><circle cx="465" cy="303" r="3" fill="#1359a4"/>
+<path class="elem" d="M483 303 h8 M491 303 l17 -12 M512 303 h7"/><circle cx="491" cy="303" r="2" fill="#222"/><circle cx="512" cy="303" r="2" fill="#222"/>
+<path class="elem" d="M519 303 h5 M524 295 v16 l16 -8 z M543 294 v18 M543 303 h28"/>
+<path class="row" d="M571 303 V335"/><circle class="dot" cx="571" cy="335" r="3.2"/><text class="small" x="479" y="286">S11</text>
+<path class="rail" d="M650 303 h18"/><circle cx="650" cy="303" r="3" fill="#1359a4"/>
+<path class="elem" d="M668 303 h8 M676 303 l17 -12 M697 303 h7"/><circle cx="676" cy="303" r="2" fill="#222"/><circle cx="697" cy="303" r="2" fill="#222"/>
+<path class="elem" d="M704 303 h5 M709 295 v16 l16 -8 z M728 294 v18 M728 303 h28"/>
+<path class="row" d="M756 303 V335"/><circle class="dot" cx="756" cy="335" r="3.2"/><text class="small" x="664" y="286">S12</text>
+<text x="14" y="430">D9</text><path class="row" d="M45 425 H810"/>
+<path class="rail" d="M95 393 h18"/><circle cx="95" cy="393" r="3" fill="#1359a4"/>
+<path class="elem" d="M113 393 h8 M121 393 l17 -12 M142 393 h7"/><circle cx="121" cy="393" r="2" fill="#222"/><circle cx="142" cy="393" r="2" fill="#222"/>
+<path class="elem" d="M149 393 h5 M154 385 v16 l16 -8 z M173 384 v18 M173 393 h28"/>
+<path class="row" d="M201 393 V425"/><circle class="dot" cx="201" cy="425" r="3.2"/><text class="small" x="109" y="376">S13</text>
+<path class="rail" d="M280 393 h18"/><circle cx="280" cy="393" r="3" fill="#1359a4"/>
+<path class="elem" d="M298 393 h8 M306 393 l17 -12 M327 393 h7"/><circle cx="306" cy="393" r="2" fill="#222"/><circle cx="327" cy="393" r="2" fill="#222"/>
+<path class="elem" d="M334 393 h5 M339 385 v16 l16 -8 z M358 384 v18 M358 393 h28"/>
+<path class="row" d="M386 393 V425"/><circle class="dot" cx="386" cy="425" r="3.2"/><text class="small" x="294" y="376">S14</text>
+<path class="rail" d="M465 393 h18"/><circle cx="465" cy="393" r="3" fill="#1359a4"/>
+<path class="elem" d="M483 393 h8 M491 393 l17 -12 M512 393 h7"/><circle cx="491" cy="393" r="2" fill="#222"/><circle cx="512" cy="393" r="2" fill="#222"/>
+<path class="elem" d="M519 393 h5 M524 385 v16 l16 -8 z M543 384 v18 M543 393 h28"/>
+<path class="row" d="M571 393 V425"/><circle class="dot" cx="571" cy="425" r="3.2"/><text class="small" x="479" y="376">S15</text>
+<path class="rail" d="M650 393 h18"/><circle cx="650" cy="393" r="3" fill="#1359a4"/>
+<path class="elem" d="M668 393 h8 M676 393 l17 -12 M697 393 h7"/><circle cx="676" cy="393" r="2" fill="#222"/><circle cx="697" cy="393" r="2" fill="#222"/>
+<path class="elem" d="M704 393 h5 M709 385 v16 l16 -8 z M728 384 v18 M728 393 h28"/>
+<path class="row" d="M756 393 V425"/><circle class="dot" cx="756" cy="425" r="3.2"/><text class="small" x="664" y="376">S16</text>
+<text x="455" y="495" text-anchor="middle" class="small">Barra del simbolo = fascetta del diodo: sempre verso la riga rossa.</text>
+<text x="455" y="518" text-anchor="middle" class="small">I fili che si incrociano senza pallino non sono collegati.</text></svg>
